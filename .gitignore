@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Environment variables
+.env
+*.env
+
+# API Keys (CRITICAL - NEVER UPLOAD)
+.env.local
+.env.production
+
+# Generated files
+embeddings.npy
+chunks.pkl
+
+# PDF files (optional - you may want to include or exclude)
+data/*.pdf
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/package-lock.json
+
+# OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
